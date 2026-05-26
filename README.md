@@ -9,7 +9,7 @@
 ## Possibilities
 
 - **STP (Spanning Tree Protocol)**  
-    – Taking over the Root Bridge role 
+    – Taking over the Root Bridge role
     – BPDU flood (DoS)
 
 - **CDP / HSRP**  
